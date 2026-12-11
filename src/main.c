@@ -39,7 +39,7 @@ int main()
 			break;
 		case 3:
 			for (size_t i = 0; i < inventory_size ; ++i) {
-				print_item_by_type(&inventory[i], i + 1);
+				print_item_properties(&inventory[i], i + 1);
 			}
 			break;
 		case 4:

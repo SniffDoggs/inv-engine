@@ -1,8 +1,7 @@
 #include <stdio.h>
 #include "inventory.h"
 
-/* inspect category of item and print its properties accordingly */
-void print_item_by_type(item *item_ptr, size_t item_index)
+void print_item_properties(item *item_ptr, size_t item_index)
 {
 	if (item_ptr->category == ITEM_WEAPON) {
 		printf("*********************************************************************************\n"
